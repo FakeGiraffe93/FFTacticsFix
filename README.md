@@ -11,10 +11,15 @@ A plugin that aims to provide additional options and fix issues with Final Fanta
 - [ ] Increase framerate
       
 ## Installation
-1. [Download](https://github.com/cipherxof/FFTacticsFix/releases) the original release and extract the zip to the root of your game directory.
-2. Release 0.1.1 and older don't have the ultrawide fix for game version 1.5. To get it, [build this fork](#building) and replace `scripts/FFTacticsFix.asi` in your game directory with your build.
- 
-<img width="905" height="352" alt="image" src="https://github.com/user-attachments/assets/6b576ce9-44c6-4a45-821a-d6674286312d" />
+[Download](https://github.com/FakeGiraffe93/FFTacticsFix/releases/latest) `FFTacticsFix.zip` and extract it to the root of your game directory, next to `FFT_enhanced.exe`:
+
+```
+FFT_enhanced.exe
+dinput8.dll
+scripts/FFTacticsFix.asi
+```
+
+Game version 1.5.2 doesn't load the mod if the loader is named `wininet.dll`, as in older releases. If you have that file from an older release, you can delete it.
 
 ## Configuration
 
@@ -50,14 +55,14 @@ cd FFTacticsFix
 msbuild FFTacticsFix.sln /p:Configuration=Release /p:Platform=x64
 ```
 
-The plugin is then in `x64/Release/FFTacticsFix.asi`.
+The plugin is then in `x64/Release/FFTacticsFix.asi`. Copy it to the `scripts` folder in your game directory.
 
 ## Steam Deck / Linux
 
 Use the following launch options
 
 ```bash
- `WINEDLLOVERRIDES="wininet,winhttp=n,b" %command%` 
+ `WINEDLLOVERRIDES="dinput8,wininet,winhttp=n,b" %command%` 
  ```
  
 ## Before/After (Filter Removed/Increased Resolution/Ultrawide)
