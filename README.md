@@ -59,12 +59,12 @@ The plugin is then in `x64/Release/FFTacticsFix.asi`. Copy it to the `scripts` f
 
 ## Steam Deck / Linux
 
-Use the following launch options
+In Steam, open the game's Properties and paste this into Launch Options:
 
 ```bash
- `WINEDLLOVERRIDES="dinput8,wininet,winhttp=n,b" %command%` 
- ```
- 
+WINEDLLOVERRIDES="dinput8,wininet,winhttp=n,b" %command%
+```
+
 ## Before/After (Filter Removed/Increased Resolution/Ultrawide)
 
 ![ultrawide](https://github.com/user-attachments/assets/4ff92e18-cf6e-4ef3-84ad-164fa4f05638)
