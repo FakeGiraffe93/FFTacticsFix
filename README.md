@@ -22,6 +22,7 @@ scripts/FFTacticsFix.ini
 RenderScale = 4 # 4 is the default. 10 is 4k
 PreferMovies = 1 # Play movies instead of cutscenes
 DisableFilter = 1 # Disable the grain filter
+HudAtEdges = 1 # Move the HUD in battle and on the world map to the edges of an ultrawide screen. 0 keeps it within 16:9
 ```
 
 *Ultrawide users must launch their game in borderless windowed mode with your preferred ultrawide resolution. Changing resolutions after launch will not work**
